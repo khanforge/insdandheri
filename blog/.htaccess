@@ -1,0 +1,12 @@
+RewriteEngine On
+RewriteBase /blog/
+
+RewriteRule ^article/([a-z0-9\-]+)/?$ article.php?slug=$1 [L,QSA]
+RewriteRule ^category/([a-z0-9\-]+)/?$ category.php?slug=$1 [L,QSA]
+RewriteRule ^search/?$ search.php [L,QSA]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^rss\.xml$ rss.php [L]
+
+RewriteRule ^includes/ - [F,L]
+
+
