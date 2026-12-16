@@ -22,8 +22,8 @@ require __DIR__.'/includes/header.php';
   <?php if (!$posts): ?><p class="empty">No articles in this category yet.</p>
   <?php else: ?><div class="row blog-grid">
     <?php foreach ($posts as $p): ?><div class="col-md-4 col-sm-6"><article class="blog-card">
-      <?php if ($p['featured_image']): ?><a class="card-img" href="article/<?= e($p['slug']) ?>"><img src="<?= e($p['featured_image']) ?>" alt="<?= e($p['featured_image_alt'] ?: $p['title']) ?>" loading="lazy"></a><?php endif; ?>
-      <div class="card-body"><h3><a href="article/<?= e($p['slug']) ?>"><?= e($p['title']) ?></a></h3>
+      <?php if ($p['featured_image']): ?><a class="card-img" href="/blog/article/<?= e($p['slug']) ?>"><img src="<?= e($p['featured_image']) ?>" alt="<?= e($p['featured_image_alt'] ?: $p['title']) ?>" loading="lazy"></a><?php endif; ?>
+      <div class="card-body"><h3><a href="/blog/article/<?= e($p['slug']) ?>"><?= e($p['title']) ?></a></h3>
       <p><?= e($p['excerpt'] ?: excerpt_of($p['content'],140)) ?></p>
       <div class="meta"><span><?= e($p['author']) ?></span><span>·</span><time datetime="<?= e($p['published_at']) ?>"><?= e(format_date($p['published_at'])) ?></time></div></div>
     </article></div><?php endforeach; ?>
