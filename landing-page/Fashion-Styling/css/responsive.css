@@ -1,0 +1,536 @@
+/* ======================= 3 - ResponsiveCSS-START ===========================  */
+
+/* == Heading-START == */
+@media only screen and (max-width:1199px){
+  h1,h2,h3,h4,h5,h6{font-size:3.6rem;}
+}
+@media only screen and (max-width:1199px){
+  h1,h2,h3,h4,h5,h6{font-size:3.2rem;}
+}
+@media only screen and (max-width:991px){
+  h1,h2,h3,h4,h5,h6{font-size:2.8rem;}
+}
+@media only screen and (max-width:767px){
+  h1,h2,h3,h4,h5,h6{font-size:2.3rem;}
+}
+@media only screen and (max-width:576px){
+  h1,h2,h3,h4,h5,h6{font-size:1.9rem;}
+}
+
+/* == Heading-CLOSE == */
+@media only screen and (min-width:992px) and (max-width:1299px){
+}
+@media only screen and (min-width:768px){
+}
+@media only screen and (min-width:992px){
+  #testi-slider.owl-carousel .owl-stage-outer::after{content:"";position:absolute;top:0px;width:1px;height:100%;bottom:0px;background-color:#e1e1e1; display: none; left:50%;-o-transform:translateX(-50%);-ms-transform:translateX(-50%);-webkit-transform:translateX(-50%);-moz-transform:translateX(-50%);transform:translateX(-50%);}
+  #alumni-slider.owl-carousel .owl-stage-outer::after{content:"";position:absolute;top:0px;width:1px;height:100%;bottom:0px;background-color:#e1e1e1;left:50%;-o-transform:translateX(-50%);-ms-transform:translateX(-50%);-webkit-transform:translateX(-50%);-moz-transform:translateX(-50%);transform:translateX(-50%);}
+
+  /* .container{width:92%;} */
+
+/* .navbar>.container{width:100%;} */}
+@media only screen and (min-width:1025px){
+
+/* .container{width:90%;} */}
+@media only screen and (min-width:1199px){
+
+/* .container{width:85%;} */}
+@media only screen and (min-width:1399px){
+  .container{width:81%;}
+}
+@media only screen and (min-width:992px){
+ .course-img img {
+
+    width: 100%;
+}
+
+  .specrow .cols{padding-left:10px;padding-right:10px;margin-bottom:20px;}
+}
+@media only screen and (min-width:768px){
+   .course-img img {
+
+    width: 100% !important;
+}
+}
+@media only screen and (min-width:576px){
+  .affiliation li:last-child{border-right:0px;}
+   .course-img img {
+
+    width: 100%;
+}
+
+}
+@media only screen and (min-width:400px){
+  .affiliation li:last-child{border-right:0px;}
+}
+@media only screen and (min-width:768px) and (max-width:991px){
+  .specrow .cols{padding-left:5px;padding-right:5px;margin-bottom:10px;}
+}
+@media only screen and (max-width:1920px){
+}
+@media only screen and (max-width:1600px){
+}
+@media only screen and (max-width:1400px){
+}
+@media only screen and (max-width:1399px){
+}
+@media only screen and (max-width:1299px){
+  .navbar-nav .nav-item:last-child a{border:0rem;}
+  .proghigh-title p{font-size:1.3rem;}
+  .prog-title h4{font-size:1.62rem;}
+  .navbar-nav .nav-item a{padding:0rem 0.8rem!important;}
+  .navbar-nav .nav-item:last-child a{border:0rem;}
+  .rankDescription h4{font-size:1.5rem;}
+  .facilitysep{padding:1.5rem 1rem;min-height:188px;}
+  .ch-title h4{font-size:1.85rem;}
+  .ch-title h5{font-size:1.4rem;}
+  .ch-title p{font-size:1.4rem;}
+  .alumnich-title h4{font-size:1.85rem;}
+  .alumnich-title h5{font-size:1.4rem;}
+  .alumnich-title p{font-size:1.4rem;}
+  .highlightBxInr h4{font-size:1.8rem;}
+  .highlightBxInr p{font-size:1.6rem;}
+  .electiveDescription p{font-size:1.6rem;}
+  .ticklist ul li{font-size:1.6rem;}
+  .placeticklist ul li{font-size:1.6rem;}
+  .pkgticklist ul li{font-size:1.9rem;}
+}
+@media only screen and (max-width:1199px){
+  .prog-title h4{font-size:1.5rem;margin-bottom:0.7rem;}
+  .para h5{font-size:1.7rem;}
+  .para p{font-size:1.5rem;}
+  .schContent p{font-size:1.4rem;}
+  .applynowsec a{font-size:2.4rem;}
+  .navbar-nav .nav-item a{padding:0rem 0.7rem!important;font-size:1.35rem;}
+  .navbar-nav .nav-item:last-child a{border:0rem;}
+  .approvalbx p{font-size:1.35rem;}
+  .rankDescription h4{font-size:1.48rem;}
+  .dsu-addmission h1{font-size:6.5rem;}
+  .dsu-addmission h2{font-size:2.8rem;}
+  .oppBoxTitle h4{font-size:2.35rem;}
+  .highlightBxInr h4{font-size:1.6rem;}
+  .electiveDescription p{font-size:1.55rem;}
+  .ticklist ul li{font-size:1.55rem;}
+  .placeticklist ul li{font-size:1.5rem;}
+  .pkgticklist ul li{font-size:1.75rem;}
+  .highlightBxInr p{font-size:1.5rem;}
+  .logo img{width:34rem;}
+  .timeContent p{font-size:2rem;}
+  .alumniDescription p,.aboutDescription p{font-size:1.6rem;}
+  .sub-title h6{font-size:1.75rem;}
+  .proghigh-title h4{font-size:1.45rem;}
+  .specDescription h4{font-size:1.6rem;}
+  .timeContent p span small{font-size:1.5rem;}
+}
+@media only screen and (max-width:1024px){
+  #hero.container-fluid,#hero.container-fluid .row{padding-left:0px;padding-right:0px;margin-right:0px;margin-left:0px;}
+  .ch-title p{font-size:1.35rem;}
+
+  /* owl */
+  .owl-theme .owl-nav [class*=owl-]{width:3.5rem!important;height:3.5rem!important;line-height:3.8rem!important;font-size:2.5rem!important;top:-60px;}
+  .owl-theme .owl-nav .owl-prev{right:5rem;}
+  #testi-slider.owl-theme .owl-nav [class*=owl-]{top:-110px;}
+}
+@media only screen and (max-width:991px){
+  .logo img{width:22rem;}
+    .course-img img {
+
+    width: 100% !important;
+}
+.py-8 {
+    padding-top: 0rem!important;
+    padding-bottom: 2rem!important;
+}
+.py-5 {
+    padding-top: 1rem!important;
+    padding-bottom: 3rem!important;
+}
+  .logo_right img{width:22rem;}
+  #header.sticky .header-absolute .logo img{width:18rem;}
+  .mobview{display:block!important;}
+  .mobhide{display:none!important;}
+  .mobile{display:block!important;}
+  .top-head{padding:2px 0;}
+  .logo{text-align:center;}
+  .header .approvalbx p{font-size:14px;}
+  .logo_right img{width:8rem;}
+  #heroo{position:relative;display:none;}
+  .bc-img01{background-size:cover;background:#000016;}
+  .dsu-intro{position:relative;height:auto;top:unset;top:initial;left:unset;left:initial;bottom:initial;bottom:unset;padding-top:0px;width:100%;background-color:#000016;background-image:url(../images/banner.jpg);background-size:cover;background-position:top center;background-repeat:no-repeat;}
+  
+  .footer{height:130px;margin-bottom:1px;}
+  .dsu-intro .leftsec_content{width:100%;display:table;text-align:center;position:relative;}
+  .dsu-intro .col-sm-5{width:100%;}
+  .applyBox{width:100%;margin:0px auto 20px;float:none;}
+  .dsu-form{max-width:300px;margin:10px auto 0;float:none;height:auto;padding:2rem 2rem;background-color:rgba(17,22,23,0.75);}
+  .dsu-addmission{margin-top:10px;margin-bottom:5px;display:block;}
+  .dsuInner{max-width:100%;}
+  .oppsection .sectionInner{margin-top:0.5rem!important;}
+  .progsection .sectionInner{padding-left:0;padding-right:0;}
+  .progContent{padding:2rem 1.7rem;border-radius:1.5rem;}
+  .oppBox{width:100%;padding:2.7rem 1.2rem;}
+  .prog-title .para{text-align:left;}
+  .prog-title h4{font-size:1.4rem;margin-bottom:0.5rem;}
+  .para{text-align:center;}
+  .para h5{font-size:1.7rem;}
+  .para p{font-size:1.4rem;}
+  .schContent p{font-size:1.4rem;font-weight:400;line-height:1.7;text-shadow:1px 1px 2px rgba(0,0,0,0.5);}
+  .mylist ul li{font-size:1.3rem;}
+  .widget-title.text-left{text-align:center;}
+  .prohighsection .widget-title.text-left{text-align:left;}
+
+  /* == Headingborders-START == */
+  .widget-title h3.titleborder:before{content:"";}
+  .widget-title.text-left h3.titleborder:before{content:"";left:50%;transform:translateX(-50%);}
+
+  /* == Headingborders-CLOSE == */
+  .ch-title h4{text-align:center;}
+  .ch-title h5{text-align:center;margin-bottom:1rem;}
+  .alumnich-title h4{text-align:center;}
+  .alumnich-title h5{text-align:center;margin-bottom:1rem;}
+  .proghigh-title h4{text-align:center;}
+  .proghigh-title h5{text-align:center;}
+  .ch-title p{min-height:unset;min-height:initial;}
+  .alumnich-title p{min-height:unset;min-height:initial;}
+  .abtkey_row .cols:first-child{order:1!important;}
+  .abtkey_row .cols:last-child{order:2!important;}
+  .section{padding-top:2rem!important;padding-bottom:2rem!important;}
+  .prohighsection{padding-top:0rem!important;padding-bottom:0rem!important;}
+  #prog-slider.owl-theme .items .col-12{flex:0 0 auto;width:100%;}
+  #testi-slider.owl-theme .items .col-12{flex:0 0 auto;width:100%;}
+  #alumni-slider.owl-theme .items .col-12{flex:0 0 auto;width:100%;}
+  .ch-title .description{padding-top:10px;border-left:0px solid #e1e1e1;border-top:1px solid #e1e1e1;}
+  .alumnich-title .description{border-left:0px solid #e1e1e1;}
+  .navbar-brand img{width:8rem;background-color:#f68321;}
+  #header.sticky .header-absolute .logo_right img{width:7.5rem;}
+  .header{position:relative;background:#fff !important;background:-moz-linear-gradient(180deg,rgba(213,70,70,1) 0%,rgba(191,49,49,1) 35%,rgba(188,45,45,1) 90%);background:-webkit-linear-gradient(180deg,rgba(213,70,70,1) 0%,rgba(191,49,49,1) 35%,rgba(188,45,45,1) 90%);background:linear-gradient(180deg,rgba(213,70,70,1) 0%,rgba(191,49,49,1) 35%,rgba(188,45,45,1) 90%);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#d44545',endColorstr='#bc2d2d',GradientType=1);-o-transition:all 0.5s ease-in-out;-ms-transition:all 0.5s ease-in-out;-moz-transition:all 0.5s ease-in-out;-webkit-transition:all 0.5s ease-in-out;transition:all 0.5s ease-in-out;box-shadow:0 0.1rem 1rem rgba(0,0,0,0.55);}
+  .header .top-head .navbar{padding:0rem 0rem!important;}
+  .form-inline .nav-item{width:100%;text-align:center;}
+  .dsu-addmission h1 span {
+    font-weight: 700;
+    display: block;
+    color: #e39632;
+    font-size: 3.1rem;
+}
+  .form-inline .nav-item img{width:5rem;}
+  .navbar-nav{margin:0;padding:0rem;}
+  .navbar-nav .nav-item{width:100%;}
+  .navbar-nav .nav-item a{padding:0.6rem 0.6rem!important;border:0;border-bottom:0.1rem solid rgba(255,255,255,0.4);letter-spacing:0.05rem;color:#ffffff;font-size:1.3rem;}
+  .navbar-nav .nav-item:last-child a{border:0rem;}
+  span.mobhead{width:100%;position:relative;}
+  .navbar-nav .nav-item a:hover,.navbar-nav .nav-item a:focus,.navbar-nav .nav-item a:active,.navbar-nav .nav-item a.active,.navbar-nav .nav-item a.is-active-top-nav__1level{color:#000016;}
+  .navbar-toggler{background-color:#ffffff!important;position:absolute;top:25px;right:15px;}
+  .approvalbx p{font-size:1.35rem;}
+  .applynowsec a{font-size:2rem;}
+  .footer p{font-size:1.3rem;}
+  .progBox{padding:0.5rem;}
+  .tool_row{padding:0 1.5rem;}
+  .sliderprofile figure{margin-top:0rem;}
+
+  /* .sliderprofile figure img{max-width:15rem;} */
+  .topQuote{width:7rem;}
+  .proghighProfile figure img{max-width:8rem;}
+  .dsu-addmission h1{font-size:5rem;margin-bottom:0.5rem;}
+  .dsu-addmission h2{font-size:2.6rem;margin:1rem 0;}
+  .dsu-addmission h3{font-size:1.5rem;margin-top:0rem;margin-bottom:0rem;}
+  .dsu-addmission h4{font-size:1.45rem;}
+  .dsu-addmission p{font-size:1.6rem;}
+  .dsu-addmission p span{font-size:2.8rem;}
+  .navmenu{width:100%;}
+  .navbar-container{width:100%;}
+  .form-inline .nav-item p{color:#ffffff;line-height:1.2;font-size:1.5rem;font-weight:500;margin-top:7px;}
+  .form-inline .nav-item p a{color:inherit;}
+  .form-inline .nav-item p a:hover,.approvalbx p a:focus{color:#000016;}
+  .prohighContainer.vector figure{margin-top:0.5rem;text-align:center;width:100%;}
+  .prohighContainer.vector figure img{max-width:28rem;margin:0 auto;}
+  .electiveContent .sub-title p{text-align:justify;}
+  .ticklist{margin-bottom:0rem;}
+  .pkgticklist ul li{margin-bottom:0rem;}
+  .oppBoxTitle h4{font-size:2.2rem;}
+  .oppSecCont .oppBox:first-child,.oppSecCont .oppBox:last-child{width:100%;}
+  .aboutBox .sub-title p{text-align:justify;margin-bottom:1.5rem;}
+  .aboutsection .sectionInner{margin-top:0rem;margin-bottom:0rem;}
+  .elective_row .colm:nth-child(1){display:none;}
+  .title-wrap{padding-bottom:1.3rem;}
+  .dsuInnerContent ul{list-style:none;}
+  .dsuInnerContent ul li{border-bottom:dashed 1px #ffffff;}
+  .alumniDescription p,.aboutDescription p{font-size:1.55rem;}
+  .timeContent{padding:1rem 0.7rem;}
+  .timerow .colm::after{content:'';position:absolute;bottom:1px; display: none; left:0px;right:0px;width:100px;height:1px;background-color:#e5e5e5;margin:0 auto;}
+  .timerow .colm:last-child::after{content:'';display:none;}
+  .timeContent p{font-size:1.8rem;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;}
+  .timeContent p b{font-size:4rem;line-height:1;width:100%;text-align:center;margin-bottom:0.5rem;}
+  .timeContent p span{text-align:center;}
+  .timeContent p span small{text-align:center;}
+  .widget-title img{max-width:27rem;}
+  .specDescription h4{font-size:1.5rem;}
+  .elective_row .colm:last-child{border-left:0px;border-top:1px solid #e7e7e7;}
+  .electiveContent{width:100%;padding:15px 0px 0;}
+  .packageSecInr{width:100%;max-width:100%;justify-content:center!important;margin:0 auto;}
+  .packageBx h6{font-size:1.8rem;}
+  .packageBx h6 b{font-size:4.5rem;}
+  .packageBx{padding:20px 20px;}
+  .pkglisticon span b{font-size:2.8rem;padding:0 7px;}
+  .pkgticklist ul li{font-size:1.55rem;}
+  .pkgticklist ul{width:100%;}
+  .placeContainer{padding:10px 0px;}
+  .placeticklist ul li{padding:7px 0px;font-size:1.55rem;}
+  .alumnich-title p{text-align:center;}
+  #alumni-slider.owl-theme .owl-nav [class*=owl-]{top:-100px;}
+  .alumniContainer{padding:0rem 0rem;}
+  .sub-title h6{font-size:1.65rem;}
+  
+ .sideNavi{right:0px;top:auto;bottom:0px;width:100%;transform:rotate(0deg);}
+  .sideNaviInner{display:flex;}
+  .sideNavi a{width:100%;display:inline-block;text-align:center;padding:15px 10px;font-size:2rem;} 
+  
+}
+@media only screen and (max-width:767px){
+  .container{width:100%;max-width:100%;}
+  .logo{text-align:center;}
+  .header .approvalbx p{font-size:12px;}
+  .logo_right{float:none;text-align:center;justify-content:center!important;flex:0 0 100%;max-width:100%;}
+  .chsliderGrid{margin-top:0rem!important;margin-bottom:0rem!important;}
+  .alumnichsliderGrid{margin-top:0rem!important;margin-bottom:0rem!important;}
+  .testisection .sectionInner{margin-top:0rem!important;}
+  .oppsection .sectionInner{margin-top:0rem!important;}
+  .progsection .sectionInner{margin-top:0rem!important;}
+  .logo img{width:18rem;}
+  .logo_right img{width:18rem;}
+  .schsectionWrap .sectionInner{padding-left:1rem;padding-right:1rem;}
+  .progsection .sectionInner{padding-left:1rem;padding-right:1rem;}
+  .rankDescription p{font-size:1.3rem;}
+  .prohighContainer{margin-bottom:1rem;}
+  .proghighrow .colm:last-child .prohighContainer{margin-bottom:0rem;padding:0rem 7px;}
+  .aboutContainer{padding-left:0rem;padding-right:0rem;}
+  .prohighsection .widget-title.text-left{text-align:center;}
+  .widget-title.text-left h3.titleborder::after{content:"";left:50%;margin:0 auto;-moz-transform:translateX(-50%);-webkit-transform:translateX(-50%);transform:translateX(-50%);}
+  .widget-title.text-left h3.titleborder,.widget-title h3.titleborder{min-width:85%; font-size: 2.2em;}
+  .proghigh-title h4{font-size:1.4rem;}
+  .course-btn-s.font-a {
+    padding: 8px 15px;
+    color: #30335c;
+    font-size: 1.0em;
+    border: 1px solid #896447;
+    margin: 0 17px 0 0;
+    font-weight: 600;
+    box-shadow: 0 0.4rem 1rem rgb(0 0 0 / 9%);
+    transition: 0.5s;
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+    transform: translateY(0);
+}
+.aboutimages {
+    display: none;
+}
+.inner .carrer li{ font-size: 11px;}
+.aboutContent p {
+    color: #fff;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 1.1em;
+    line-height: 1.7em;
+    
+}
+.row.nbfd {
+    display: flex;
+    flex-direction: column-reverse;
+}
+.conurse-content-area h2 {
+    font-size: 2.0em;
+}
+.aboutContent {
+    padding-top: 7px;
+}
+h3.elegibilty {
+    font-family: 'Rajdhani', sans-serif;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 2.8em;
+    padding-bottom: 20px;
+    color: #f39226;
+    text-align: center;
+}
+section#section3 {
+    background: url(../images/elegibilty-bg.png);
+    background-size: cover;
+    height: auto;
+}
+.aboutContent h2 {
+    color: #e39632;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 2.5em;
+    padding-bottom: 10px;
+    font-family: 'Rajdhani', sans-serif;
+    text-align: center;
+}
+  #rank-slider.owl-carousel .items{padding-left:5%;padding-right:5%;}
+  .facilitysep{padding:1.5rem 1rem;min-height:170px;}
+  .prohighContainer.vector::before{display:none;}
+  #prog-slider.owl-carousel .items{margin-bottom:1rem;}
+  .sub-title h6{font-size:1.6rem;}
+  .sub-title h6 small{font-size:1.55rem;}
+  .timeContent p{font-size:1.7rem;font-weight:600;}
+  .timeContent p span small{font-size:1.45rem;font-weight:400;}
+  .specDescription h4{font-size:1.45rem;padding:0.5rem 5%;}
+  .specsection .sectionInner{padding-left:7px;padding-right:7px;}
+  .specrow .cols{margin-bottom:15px;}
+  .electivesec{padding-left:10px;padding-right:10px;}
+  .placeInner{padding-left:10px;padding-right:10px;}
+  .progContainer{padding:1rem 0.7rem;}
+  .placeContent h5{font-size:2.2rem;margin-bottom:10px;}
+  .placeticklist ul li{font-size:1.5rem;}
+  .choiceContent h5{font-size:1.8rem;margin-bottom:10px;}
+  .testiprorow .col-12:first-child .sliderprofile{max-width:18rem;margin:0 auto;}
+  .topQuote{width:4rem;}
+  .ch-title p{text-align:center;}
+  .moreless-buttonSec{text-align:center;margin-top:1.5rem;}
+  .aboutsection .sectionInner{padding-left:10px;padding-right:10px;}
+  .oppContainer{padding-left:5px;padding-right:5px;}
+  .sub-title{padding-left:5px;padding-right:5px;}
+  .alumniDescription p,.aboutDescription p{font-size:1.45rem;}
+  .oppSecCont{padding:0px 0px;}
+  
+ .sideNavi a {
+    display: block;
+    text-align: center;
+    padding: 12px 2px;
+    margin-bottom: 0;
+}
+
+.sideNavi-item {
+    width: 50%;
+}
+
+.sideNavi-flex {
+    display: flex;
+} 
+}
+@media only screen and (max-width:576px){
+  .dsuInnerContent ul{margin-left:0px;width:90%;list-style:none;margin:1rem auto;}
+  .logo img{width:13rem;}
+  .logo_right img{width:18rem;}
+  #header.sticky .header-absolute .logo img{width:10rem;}
+  .logo{text-align:center;flex:0 0 100%;max-width:100%;}
+  .brand-logo-section{width:100%;}
+  .loader img{width:10rem;}
+  .footer{padding:15px 0px;}
+  .footer p{font-size:13px;}
+  .logo_right{margin-top:0px;float:none;text-align:center!important;justify-content:center!important;}
+
+  /* .header .logo_right{display:none!important;} */
+  .affiliation li{width:33.33%;margin-bottom:10px;}
+
+  /* .sliderprofile figure img{max-width:14rem;} */
+  .prog_row .cols{margin-bottom:1rem;}
+  .para h5{font-size:1.6rem;}
+  .schContent p{font-size:1.35rem;}
+  .progContent{padding:1.5rem 1.5rem;}
+  .dsu-form{padding:1.8rem 1.5rem;}
+  .contact_fild{padding:0px 0px 0px;}
+  .chBox{padding:0rem;}
+  .alumnichBox{padding:0rem;}
+  .ch-title h4{font-size:1.75rem;}
+  .ch-title h5{font-size:1.37rem;}
+  .alumnich-title h4{font-size:1.75rem;}
+  .alumnich-title h5{font-size:1.37rem;}
+  .proghigh-title h4{font-size:1.4rem;}
+  .proghigh-title h5{font-size:1.4rem;}
+  .section{padding-top:1.5rem!important;padding-bottom:1.5rem!important;}
+  .prohighsection{padding-top:0rem!important;padding-bottom:0rem!important;}
+  .oppBox{width:100%;padding:2.7rem 0rem;}
+  .alumnisection .sectionInner{padding-left:0rem;padding-right:0rem;}
+  .applynowsec a{font-size:1.5rem;}
+  .testisection .sectionInner{padding-left:1rem;padding-right:1rem;}
+  .tool_row{padding-left:0.5rem;padding-right:0.5rem;}
+  .dsu-addmission h3{font-size:1.45rem;}
+  .dsu-addmission h3 span{display:inline-block;}
+  .dsu-addmission h3 br,.dsu-addmission h3 span br{display:none;}
+  .sub-title h6{font-size:1.5rem;}
+  .sub-title h6 small{font-size:1.45rem;}
+  .prog-title h4{font-size:1.6rem;}
+  .fancybox-slide{padding:20px 10px!important;}
+  .dsu-addmission h1{font-size:4.2rem;}
+  .dsu-addmission h2{font-size:2rem;margin-bottom:0.8rem;}
+  .dsu-addmission h4{font-size:1.4rem;}
+  .dsu-addmission p{font-size:1.45rem;display:inline-block;margin-top:0rem;}
+  .dsu-addmission p br{display:none;}
+  .dsu-addmission p span{font-size:2.4rem;}
+  .videoplay .fa{font-size:3.5rem;}
+  .rankDescription h4{font-size:1.55rem;padding:3rem 1.5rem;}
+  .awardBase{max-width:29rem;}
+  .topQuote{width:4rem;}
+  .proghighProfile{padding:0;}
+  .proghighProfile figure img{max-width:6rem;}
+  .prohighContainer{padding:0rem 0rem;}
+  .progContainer{min-height:unset;min-height:initial;}
+  .alumniContainer{min-height:unset;min-height:initial;}
+  .facilitysep{min-height:150px;}
+  .oppBoxTitle h4{font-size:2rem;}
+  .electiveDescription p{font-size:1.45rem;}
+  .ticklist ul li{font-size:1.45rem;}
+  .placeticklist ul li{font-size:1.45rem;}
+  .pkglisticon span b{font-size:2.3rem;padding:0 5px;}
+  .pkgticklist ul li{font-size:1.45rem;}
+  .choiceContent h5{font-size:1.55rem;}
+  .placeContent h5{font-size:1.8rem;}
+  .placeContainer{padding:5px 0px;}
+  .sub-title p{font-size:1.5rem;}
+  .alumniDescription p,.aboutDescription p{font-size:1.4rem;}
+  .alumniContainer{padding:0rem 0rem;}
+  .packageBx{padding:15px 12px;}
+  .packageBx{text-align:center;}
+  .packageBx img{max-width:80%;}
+  #prog-slider.owl-carousel .items{margin-top:2rem;}
+  .contact-fild-box .form-check label{font-size:12px;}
+  .contact-fild-box{margin-bottom:0.8rem;}
+  .wid50 .contact-fild-box:last-child{margin-bottom:0.8rem;}
+  .wid50.justify-content-between{flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;}
+  .wid50 .contact-fild-box {width: 100%;}
+  .contact-fild-box .form-control{min-height:36px;font-size:1.3rem;}
+  .timeContent p{font-size:1.6rem;}
+  .timeContent p span small{font-size:1.4rem;}
+  .packageBx h6{font-size:1.5rem;}
+  .packageBx h6 b{font-size:3.7rem;}
+  .placelisticon span{padding-left:22px;}
+  .alumnisliderprofile figure img {max-width: 18rem;}
+  .specDescription {min-height: 7rem;}
+  .specDescription h4 {padding: 0.2rem 5%;}
+  .sub-title {padding-left: 10px;padding-right: 10px;}
+
+  /* owl */
+  .owl-theme .owl-nav [class*=owl-]{width:3rem!important;height:3rem!important;line-height:3.3rem!important;font-size:2.2rem!important;top:-20px;}
+  .owl-theme .owl-nav .owl-prev{right:3.6rem;}
+
+  #testi-slider.owl-theme .owl-nav [class*=owl-],
+  #alumni-slider.owl-theme .owl-nav [class*=owl-] {top:25%!important;}
+  
+  #testi-slider.owl-theme .owl-nav .owl-prev{left:0px!important;right: unset!important;right: initial!important;}
+  #testi-slider.owl-theme .owl-nav .owl-next{right:0px!important;}
+
+  #alumni-slider.owl-theme .owl-nav .owl-prev{left:10px!important;right: unset!important;right: initial!important;}
+  #alumni-slider.owl-theme .owl-nav .owl-next{right:10px!important;}
+
+}
+@media only screen and (max-width:480px){
+.marquee span {font-size: 2rem;}	
+	
+}
+@media only screen and (max-width:414px){
+}
+@media only screen and (max-width:375px){
+  .wid50 .contact-fild-box{width:100%;}
+}
+@media only screen and (max-width:360px){
+  .dsu-form{max-width:98%;}
+}
+@media only screen and (max-width:340px){
+  .specrow .cols{width:100%;}
+  .packageBx h6{font-size:1.35rem;}
+  .packageBx h6 b{font-size:3.2rem;}
+  .packageBx{padding:15px 10px;}
+}
+
+/* ======================= 3 - ResponsiveCSS-CLOSE ===========================  */

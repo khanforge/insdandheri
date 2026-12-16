@@ -1,0 +1,90 @@
+.resp-tabs-list li{font-size:20px;display:inline-block;padding:15px 10px;margin:0 0px 0 0;list-style:none;cursor:pointer;float:left;color:#030e49;background-color:#c3c9bd;font-weight:600;text-transform:uppercase;}
+.resp-tabs-container{padding:0px;background-color:transparent;clear:left;}
+h2.resp-accordion{cursor:pointer;padding:15px 15px;display:none;}
+h2.resp-accordion em{font-style:normal!important;}
+.resp-tab-content{display:none;padding:15px;}
+.resp-tab-active{border-bottom:none;}
+.resp-tab-active{border-bottom:none;color:#000000!important;background-color:#ffffff!important;}
+.resp-content-active,
+.resp-accordion-active{display:block;color:#006;}
+.resp-tab-content{border-top:0;padding:0px 0;  /*float: left;*/}
+h2.resp-accordion{border:1px solid rgba(255,255,255,0.4);border-top:0px solid #c1c1c1;margin:0px;position:relative;font-size:17px;font-weight:400;line-height:1.2;color:#ffffff;background-color:#000000;text-align:left;text-transform:initial;border-radius:0px;}
+h2.resp-tab-active{border-bottom:0px solid #c1c1c1!important;margin-bottom:0px!important;padding:15px 15px!important;}
+h2.resp-tab-title:last-child{border-bottom:12px solid #c1c1c1!important;background:blue;}
+
+/*-----------Vertical tabs-----------*/
+.resp-vtabs ul.resp-tabs-list{float:left;width:33%;}
+.resp-vtabs .resp-tabs-list li{display:block;margin:0 0 0px;cursor:pointer;float:none;}
+.resp-vtabs .resp-tabs-container{padding:0px;padding-left:0px;border:0;float:left;width:67%;border-radius:0px;clear:none;}
+.resp-vtabs .resp-tab-content{}
+
+
+.course__section .resp-tab-active{
+    background: #ED003D !important;
+    border:none !important;
+    color: #FFF !important;
+}
+.resp-vtabs li.resp-tab-active{position:relative;z-index:1;  /*margin-right: -1px !important;
+padding: 14px 15px 15px 14px !important;
+border-top: 1px solid;
+border: 1px solid #5AB1D0 !important;
+border-left: 4px solid #5AB1D0 !important;
+margin-bottom: 4px !important;
+border-right: 1px #FFF solid !important;*/}
+.resp-arrow{  /*width: 0;
+height: 0;
+float: right;
+margin-top: 3px;
+border-left: 6px solid transparent;
+border-right: 6px solid transparent;
+border-top: 12px solid #FFF;*/
+position:relative;float:right;padding-right:15px;}
+h2.resp-tab-active span.resp-arrow{/*border: none;
+border-left: 6px solid transparent;
+border-right: 6px solid transparent;
+border-bottom: 12px solid #FFF;*/}
+.resp-arrow:after{content:'+';position:absolute;left:0;font-family:'Glyphicons Halflings';font-size:24px!important;line-height:18px;color:#ffffff!important;}
+h2.resp-tab-active span.resp-arrow:before{content:'-';position:absolute;left:0;font-family:'Glyphicons Halflings';font-size:36px!important;line-height:16px;color:#ffffff!important;}
+h2.resp-tab-active span.resp-arrow:after{display:none;}
+
+/*-----------Accordion styles-----------*/
+h2.resp-tab-active{color:#ffffff!important;background-color:#6eb113!important;}
+.resp-easy-accordion h2.resp-accordion{display:block;}
+.resp-easy-accordion .resp-tab-content{border:1px solid #c1c1c1;}
+.resp-easy-accordion .resp-tab-content:last-child{border-bottom:1px solid #c1c1c1;  /* !important;*/}
+.resp-jfit{width:100%;margin:0px;}
+.resp-tab-content-active{display:block;}
+h2.resp-accordion:first-child{border-top:1px solid #c1c1c1;  /* !important;*/}
+
+/*Here your can change the breakpoint to set the accordion, when screen resolution changed*/
+@media only screen and (max-width:991px){
+}
+@media only screen and (max-width:768px){
+    .course__section .resp-tabs-list{
+        display: none !important;
+    }
+.proseccontent ul li.resp-tab-item{display:none!important;}
+h2.resp-accordion em b::before{content:' - ';}
+ul.resp-tabs-list{display:none;}
+h2.resp-accordion{display:block;position:relative;}
+.resp-vtabs .resp-tab-content{border:1px solid #C1C1C1;}
+.resp-vtabs .resp-tabs-container{border:none;float:none;width:100%;min-height:100px;clear:none;}
+.resp-accordion-closed{display:none!important;}
+.resp-vtabs .resp-tab-content:last-child{border-bottom:1px solid #c1c1c1!important;}
+}
+#parentHorizontalTab #ChildVerticalTab_1 ul.resp-tabs-list li{color:#878787;font-weight:normal;font-size:14px;border-bottom:1px solid #000!important;width:100%;}
+#ChildVerticalTab_1.resp-vtabs{float:left;}
+#ChildVerticalTab_1.resp-vtabs .resp-tab-active{background:#000;border-bottom:0px;}
+#ChildVerticalTab_1.resp-vtabs ul.resp-tabs-list{padding-bottom:0px;border-right:1px solid #ededed;}
+#parentHorizontalTab .resp-tab-item.resp-tab-active{color:#FFF;background:#c95227!important;}
+#parentHorizontalTab .resp-tab-item i{margin-right:8px;}
+#parentHorizontalTab .resp-tab-item{background-color:#bdbdbe!important;margin-right:3px;color:#FFF;font-weight:600;font-size:18px;}
+.resp-tab-content{padding-left:0px;}
+#ChildVerticalTab_1.resp-vtabs .resp-tabs-list li.active{background:url(../images/direction-right-steel-blue.png);width:12px;height:12px;}
+.center{text-align:center;}
+.services .course-details #ChildVerticalTab_1.resp-vtabs.resp-vtabs .resp-tab-content,
+.services .course-details #ChildVerticalTab_2.resp-vtabs.resp-vtabs .resp-tab-content,
+.services .course-details #ChildVerticalTab_3.resp-vtabs.resp-vtabs .resp-tab-content{padding-top:15px;}
+.services .course-details #ChildVerticalTab_1.resp-vtabs .resp-tabs-list li.resp-tab-active,
+.services .course-details #ChildVerticalTab_2.resp-vtabs .resp-tabs-list li.resp-tab-active,
+.services .course-details #ChildVerticalTab_3.resp-vtabs .resp-tabs-list li.resp-tab-active{border-bottom:2px solid #21b6fd!important;color:#FFF!important;background:#21b6fd!important;}
